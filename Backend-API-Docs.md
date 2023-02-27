@@ -101,7 +101,7 @@ The response is dynamically generated. This means if an error is raised this wil
               },
      Error: {
               Error: 'Unable to place Submarine',
-              Error: 'Unable to place Submarine'
+              Error: 'Maximum amount placed'
             }
 }
 ```
