@@ -125,14 +125,19 @@ The response is dynamically generated. This means if an error is raised this wil
 ```
 {
     GameID: 1,
-    Message: {
+    Success: {
               Message: 'Battleship successfully placed',
-Message: 'Battleship successfully placed',
-Message: 'Battleship successfully placed',
-Message: 'Battleship successfully placed',
-Message: 'Battleship successfully placed',
-              
-}
-
+              Message: 'Destroyer successfully placed',
+              Message: 'Destroyer successfully placed',
+              Message: 'Corvettes successfully placed',
+              Message: 'Corvettes successfully placed',
+              Message: 'Corvettes successfully placed',
+              Message: 'Submarine successfully placed',
+              Message: 'Submarine successfully placed'
+              },
+     Error: {
+              Error: 'Unable to place Submarine',
+              Error: 'Unable to place Submarine'
+            }
 }
 ```
