@@ -124,7 +124,7 @@ Each move needs 2 coordinates, column and row as a tuple. ``(column, row)``
 `{Message: 'Hit'}` <br>
 `{Message: 'Miss'}`<br>
 `{Message: 'Destroyed}`<br>
-`{Error: 'Move already played'}`
+`{Error: 'Move already played'}`<br>
 `{Error: 'Wrong player'}`
 
 ## Win
