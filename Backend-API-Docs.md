@@ -100,8 +100,9 @@ The response is dynamically generated. This means if an error is raised this wil
               Message: 'Submarine successfully placed'
               },
      Error: {
-              Error: 'Unable to place Submarine',
+              Error: 'The ship length does not meet the specification of 2',
               Error: 'Maximum amount placed'
+              Error: 'No ship provided'
             }
 }
 ```
