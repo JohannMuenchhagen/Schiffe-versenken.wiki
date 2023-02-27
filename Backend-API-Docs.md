@@ -77,47 +77,11 @@ Each ship needs a starting and an end position. Each position is provided as a t
  GameID: 1,
  PlayerID: 1,
  Ships: {
-   Battleship: {
-     Startingposition: (0,0),
-          Endposition: (0,4)
-          },
-    Corvettes: {
-      Startingposition: (1,0),
-           Endposition: (1,3)
-           },
-    Corvettes: {
-      Startingposition: (2,0),
-           Endposition: (2,3)
-           },
-    Destroyer: {
-      Startingposition: (3,0),
-           Endposition: (5,0)
-           },
-    Destroyer: {
-      Startingposition: (3,0),
-           Endposition: (3,2)
-           },
-    Destroyer: {
-      Startingposition: (8,0),
-           Endposition: (8,2)
-           },
-    Submarine: {
-      Startingposition: (1,6),
-           Endposition: (1,7)
-                      },
-    Submarine: {
-      Startingposition: (2,6),
-           Endposition: (2,7)
-           },
-    Submarine: {
-      Startingposition: (3,6),
-           Endposition: (3,7)
-           },
-    Submarine: {
-      Startingposition: (4,6),
-           Endposition: (4,7)
-           }
- }
+   Battleship: [(0,0),(0,4)],
+   Corvettes: [[(1,0),(1,3)],[(2,0),(2,3)]],
+   Destroyer: [[(3,0),(3,2)],[(4,0),(4,2)],[(5,0),(5,2)]],
+   Submarine: [[(6,0),(6,1)],[(6,2),(6,3)],[(6,4),(6,5)],[(6,6),(6,7)]] 
+     
 }
 ```
 **Response**
