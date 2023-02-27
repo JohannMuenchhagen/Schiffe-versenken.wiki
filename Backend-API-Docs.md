@@ -66,8 +66,8 @@ Each player has the following types of ships:
 
 Each ship needs a starting and an end position. Each position is provided as a tuple `(column, row)`. <br> Each ships has a maximum amount of placements. The amounts are:
 * 1 Battleship
-* 2 Destroyer
-* 3 Corvettes
+* 2 Corvettes 
+* 3 Destroyer
 * 4 Submarines
 
 **Request:**
@@ -81,23 +81,23 @@ Each ship needs a starting and an end position. Each position is provided as a t
      Startingposition: (0,0),
           Endposition: (0,4)
           },
-    Destroyer: {
+    Corvettes: {
       Startingposition: (1,0),
            Endposition: (1,3)
            },
-    Destroyer: {
+    Corvettes: {
       Startingposition: (2,0),
            Endposition: (2,3)
            },
-    Corvettes: {
+    Destroyer: {
       Startingposition: (3,0),
            Endposition: (5,0)
            },
-    Corvettes: {
+    Destroyer: {
       Startingposition: (3,0),
            Endposition: (3,2)
            },
-    Corvettes: {
+    Destroyer: {
       Startingposition: (8,0),
            Endposition: (8,2)
            },
