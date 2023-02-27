@@ -1,6 +1,6 @@
 # API Documentation
 
-This documentation is structured in such a way that a request is always shown with the corresponding answer. Each request and response is passed to a websocket in JSON format.
+This documentation is structured in such a way that a request is always shown with the corresponding answer. Each request and response is passed to a websocket in JSON format. Below are sample requests with the possible answers.
 
 ## Initialize game
 **Request:** 
