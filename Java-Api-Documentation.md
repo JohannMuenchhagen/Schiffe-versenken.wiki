@@ -19,5 +19,5 @@ The RequestBody must contain a gameId as a string:
     "spielId":"1234"
 }`
 
-## Response
+### Response
 The response is a String with the value of the before stored game information
