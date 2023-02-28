@@ -90,19 +90,18 @@ The response is dynamically generated. This means if an error is raised this wil
 {
     GameID: 1,
     Success: {
-              Message: 'Battleship successfully placed',
-              Message: 'Destroyer successfully placed',
-              Message: 'Destroyer successfully placed',
-              Message: 'Corvettes successfully placed',
-              Message: 'Corvettes successfully placed',
-              Message: 'Corvettes successfully placed',
-              Message: 'Submarine successfully placed',
-              Message: 'Submarine successfully placed'
+              Battleship: 'Battleship successfully placed',
+              Destroyer1: 'Destroyer successfully placed',
+              Destroyer2: 'Destroyer successfully placed',
+              Corvettes1: 'Corvettes successfully placed',
+              Corvettes2: 'Corvettes successfully placed',
+              Corvettes3: 'Corvettes successfully placed',
+              Submarine1: 'Submarine successfully placed',
+              Submarine2: 'Submarine successfully placed'
               },
      Error: {
-              Error: 'The ship length does not meet the specification of 2',
-              Error: 'Maximum amount placed'
-              Error: 'No ship provided'
+              Submarine3: 'The ship length does not meet the specification of 2',
+              Submarine4: 'Maximum amount placed'
             }
 }
 ```
