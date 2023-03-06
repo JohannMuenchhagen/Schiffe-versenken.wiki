@@ -14,10 +14,7 @@ The RequestBody must contain a gameId and the total game information as a string
 ## Load Game
 To load a game call `http://localhost:8080/game/get`
 ### Request
-The RequestBody must contain a gameId as a string:
-`{
-    "spielId":"1234"
-}`
+The RequestHeaders must contain a gameId as a string:
 
 ### Response
-The response is a String with the value of the before stored game information
+The response is a String with the game information
