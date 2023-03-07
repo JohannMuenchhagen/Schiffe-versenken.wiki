@@ -42,6 +42,13 @@ else:
  PlayerID: 2
 }
 ```
+or:
+```
+{
+ Message: 'Game successfully loaded',
+ PlayerID: 1
+}
+```
 else:
 ```
 {
@@ -56,13 +63,7 @@ or:
  Description: 'Maximum amount of players already reached'
 }
 ```
-or:
-```
-{
- Message: 'Game successfully loaded',
- PlayerID: 1
-}
-```
+
 ## Set ships
 Each player has the following types of ships:
 * Battleship
