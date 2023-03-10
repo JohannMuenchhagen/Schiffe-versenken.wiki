@@ -7,22 +7,22 @@ This documentation is structured in such a way that a request is always shown wi
 <br>
 ```
 {
- Type: 'initialize Game'
+ "Type": "initialize Game"
 }
 ```
 **Response:** 
 <br> If the request was successful:
 ```
 {
- Message: 'Game successfully initialized',
- GameID: 1,
- PlayerID: 1
+ "Message": "Game successfully initialized",
+ "GameID": 1,
+ "PlayerID": 1
 }
 ```
 else:
 ```
 {
- Error: 'Unable to initialize a game'
+ "Error": "Unable to initialize a game"
 }
 ```
 
@@ -30,37 +30,37 @@ else:
 **Request**
 ```
 {
- Type: 'Join',
- GameID: 1
+ "Type": "Join",
+ "GameID": 1
 }
 ```
 **Response**
 <br> If the request was successful:
 ```
 {
- Message: 'Join successful',
- PlayerID: 2
+ "Message": "Join successful",
+ "PlayerID": 2
 }
 ```
 or:
 ```
 {
- Message: 'Game successfully loaded',
- PlayerID: 1
+ "Message": "Game successfully loaded",
+ "PlayerID": 1
 }
 ```
 else:
 ```
 {
- Error: 'Unable to Join',
- Description: 'Game doesn't exist'
+ "Error": "Unable to Join",
+ "Description": "Game doesn't exist"
 }
 ```
 or:
 ```
 {
- Error: 'Unable to Join',
- Description: 'Maximum amount of players already reached'
+ "Error": "Unable to Join",
+ "Description": "Maximum amount of players already reached"
 }
 ```
 
@@ -80,10 +80,10 @@ Each ship needs a starting and an end position. Each position is provided as a t
 **Request:**
 ```
 {
- Type: 'Set',
- GameID: 1,
- PlayerID: 1,
- Ships: {
+ "Type": "Set",
+ "GameID": 1,
+ "PlayerID": 1,
+ "Ships": {
    Battleship: [[[0,0],[0,4]]],
    Corvettes: [[[1,0],[1,3]],[[2,0],[2,3]]],
    Destroyer: [[[3,0],[3,2]],[[4,0],[4,2]],[[5,0],[5,2]]],
@@ -95,20 +95,20 @@ Each ship needs a starting and an end position. Each position is provided as a t
 The response is dynamically generated. This means if an error is raised this will be displayed in the response next to the successfully placed ones.
 ```
 {
-    GameID: 1,
-    Success: {
-              Battleship: 'Battleship successfully placed',
-              Destroyer1: 'Destroyer successfully placed',
-              Destroyer2: 'Destroyer successfully placed',
-              Corvettes1: 'Corvettes successfully placed',
-              Corvettes2: 'Corvettes successfully placed',
-              Corvettes3: 'Corvettes successfully placed',
-              Submarine1: 'Submarine successfully placed',
-              Submarine2: 'Submarine successfully placed'
+    "GameID": 1,
+    "Success": {
+              "Battleship": "Battleship successfully placed",
+              "Destroyer1": "Destroyer successfully placed",
+              "Destroyer2": "Destroyer successfully placed",
+              "Corvettes1": "Corvettes successfully placed",
+              "Corvettes2": "Corvettes successfully placed",
+              "Corvettes3": "Corvettes successfully placed",
+              "Submarine1": "Submarine successfully placed",
+              "Submarine2": "Submarine successfully placed"
               },
-     Error: {
-              Submarine3: 'The ship length does not meet the specification of 2',
-              Submarine4: 'Maximum amount placed'
+     "Error": {
+              "Submarine3": "The ship length does not meet the specification of 2",
+              "Submarine4": "Maximum amount placed"
             }
 }
 ```
@@ -119,20 +119,20 @@ Each move needs 2 coordinates, column and row as a tuple. ``(column, row)``
 **Request:**
 ```
 {
- Type: 'Move',
- GameID: 1,
- PlayerID: 1,
- Coordinates: (1,1)
+ "Type": "Move",
+ "GameID": 1,
+ "PlayerID": 1,
+ "Coordinates": (1,1)
 }
 ```
 **Response:**
 <br>
-`{Message: 'Hit'}` <br>
-`{Message: 'Miss'}`<br>
-`{Message: 'Destroyed}`<br>
-`{Error: 'Move already played'}`<br>
-`{Error: 'Wrong player'}`
+`{"Message": "Hit"}` <br>
+`{"Message": "Miss"}`<br>
+`{"Message": "Destroyed"}`<br>
+`{"Error": "Move already played"}`<br>
+`{"Error": "Wrong player"}`
 
 ## Win
 This is only a response if a player wins the game.
-`{Message: 'Player 1 wins the game'}`
+`{"Message": "Player 1 wins the game"}`
