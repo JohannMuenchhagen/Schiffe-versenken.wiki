@@ -42,6 +42,11 @@ else:
  "PlayerID": 2
 }
 ```
+```
+{
+ "Message":"Player 2 joined"
+}
+```
 or:
 ```
 {
