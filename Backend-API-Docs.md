@@ -111,7 +111,7 @@ The response is dynamically generated. This means if an error is raised this wil
               "Submarine1": "Submarine successfully placed",
               "Submarine2": "Submarine successfully placed"
               },
-     "Error": {
+     "Fail": {
               "Submarine3": "The ship length does not meet the specification of 2",
               "Submarine4": "Maximum amount placed"
             }
