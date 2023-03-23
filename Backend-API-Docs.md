@@ -141,3 +141,6 @@ Each move needs 2 coordinates, column and row as a tuple. ``(column, row)``
 ## Win
 This is only a response if a player wins the game.
 `{"Message": "Player 1 wins the game"}`
+
+## Player left
+`{"Message": "Player left"}`
