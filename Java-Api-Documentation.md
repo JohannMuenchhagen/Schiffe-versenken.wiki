@@ -1,4 +1,4 @@
-# Gamesorage
+# Gamestorage
 The Tomcat server with the java application starts on port 8080.
 
 ## Save Game
@@ -18,3 +18,11 @@ The RequestHeaders must contain a gameId as a string:
 
 ### Response
 The response is a String with the game information
+
+## Get all GameIds
+To get all GameIds call `http://localhost:8080/game/getgamenumbers`
+### Request
+The request must not contain any additional headers.
+
+### Response
+The response is an Array with all GameIds as Strings.
